@@ -1,0 +1,4 @@
+{
+  "prevention_threshold": 0.55,
+  "triage_threshold": 0.5
+}
